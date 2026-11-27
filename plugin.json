@@ -4,7 +4,7 @@
   "apiVersion": 1,
   "main": "index.html",
   "pluginName": "Ctool",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "capabilities": [
     "clipboard.write"
   ],
@@ -22,5 +22,8 @@
         "正则"
       ]
     }
-  ]
+  ],
+  "engines": {
+    "mytools": ">=0.2.0 <0.3.0"
+  }
 }

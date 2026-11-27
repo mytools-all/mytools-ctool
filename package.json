@@ -1,6 +1,6 @@
 {
   "name": "@mytools-all/mytools-ctool",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ctool",
   "type": "module",
   "main": "index.html",
@@ -39,5 +39,8 @@
   ],
   "scripts": {
     "test": "node --test"
+  },
+  "engines": {
+    "mytools": ">=0.2.0 <0.3.0"
   }
 }
